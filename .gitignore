@@ -1,0 +1,12 @@
+# Binarios y archivos de oficina
+*.docx
+~$*.docx
+*.zip
+
+# Python/MicroPython
+__pycache__/
+*.pyc
+
+# SO/editores
+.DS_Store
+Thumbs.db
